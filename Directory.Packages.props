@@ -16,7 +16,7 @@
     <PackageVersion Include="Microsoft.Agents.AI" Version="1.28.0" />
 
     <!-- Model Context Protocol - example tool sourcing -->
-    <PackageVersion Include="ModelContextProtocol" Version="2.4.0" />
+    <PackageVersion Include="ModelContextProtocol" Version="2.4.1" />
 
     <!-- Provider SDKs (examples only) -->
     <!-- OpenAI is pinned to the version Microsoft.Extensions.AI.OpenAI 11.0.1 declares a dependency on. -->
