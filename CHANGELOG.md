@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-11
+
+Dependency refresh. No public API changes (package validation runs against 0.4.0).
+
+### Changed
+
+- `Microsoft.Extensions.AI` family 11.0.1 → 11.1.0, `Microsoft.Agents.AI` 1.28.0 → 1.29.0, `Microsoft.Extensions.DependencyInjection` and `Logging` abstractions 11.0.0 → 11.0.1, `ModelContextProtocol` 2.4.1, xunit v3 4.0.4.
+
 ## [0.4.0] - 2026-11-27
 
 Dependency refresh onto the .NET 11 / `Microsoft.Extensions.AI` 11 wave, plus fixes and additive
